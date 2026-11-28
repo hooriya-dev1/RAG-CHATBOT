@@ -1,4 +1,4 @@
-﻿# Bano Qabil RAG Chatbot — Hallucination Evaluation Report
+﻿# Bano Qabil RAG Chatbot: Hallucination Evaluation Report
 
 ## 1. Introduction
 
@@ -133,5 +133,5 @@ The assistant answers BanoQabil questions from website data stored in Pinecone a
 python -m venv venv
 venv\Scripts\activate
 python -m pip install -r requirements.txt
-# add API keys to .env (Pinecone, LLM)
+# add API keys to .env (Pinecone, Google Gemini, OpenAI)
 python banoqabil_rag.py banoqabil_kb.json
