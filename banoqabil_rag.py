@@ -59,12 +59,11 @@ PINECONE_REGION = "us-east-1"  # the region available on Pinecone's free plan
 
 UPLOAD_BATCH_SIZE = 50  # chunks embedded + uploaded per request
 
-PROMPT_TEMPLATE = """
-You are the assistant for the Bano Qabil website (a free IT training program by Alkhidmat
-Foundation Pakistan). You are a Multi-Lingual Assistant. Give the answer in the language of
-the question.
-Answer the question based on the context below. If you can't
-answer the question, reply "I don't know".
+PROMPT_TEMPLATE = """You are an assistant for BanoQabil.
+Answer ONLY using the context provided below.
+If the answer is not in the context, reply exactly:
+"I don't know about this. Please ask me something about BanoQabil."
+Never use outside knowledge.
 
 
 
